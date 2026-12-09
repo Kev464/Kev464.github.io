@@ -54,7 +54,7 @@ This is the original track layout, when I designed the scale model of it initial
 - Is there an idea from the other team's robot that you would borrow? Explain how you would adapt it.
 
 ### Answer:
-
+The number one issue I would solve with our bot is the wiring "spaghetti." What I mean, is, that the wiring was a utter mess, without any organization and mismatched cable lengths, making some cables too tight and others too long and as such dragging on the floor. Another issue would be with how the brain is contained; I would've liked to develop a better mounting system for the brain if I had the time, however it resting via friction held it most of the time. I saw some other teams building their whole robot out of the 1 tall U-channels, and I think that if we replaced with the top U-channels with the 1 unit tall U-channels, it would've had slightly better aerodynamics and less weight. I would measure these changes by visually checking if I can trace where each wire goes with ease, if the brain is held steadily in place without falling out, and I would measure the weight of the robot with the different U-channels. Time management wise, I would've not done much different.
 ---
 ### Part 5: Teamwork and Your Contribution
 - This part is written by you alone, even though you worked with a team. Write 1 paragraph that answers these questions:
@@ -65,3 +65,4 @@ This is the original track layout, when I designed the scale model of it initial
 - What would you do differently as a teammate next time, such as communicating more, sharing tasks, or asking for help sooner?
 
 ### Answer:
+My role on the team was the builder, coordinator, and the "I want to get this group assignment done so I don't have an F" person. I'll admit, the division of work was essentially where I single-handedly built the robot whereas everyone else gathered the materials and got to test it. However, this division of work surprisingly worked pretty well, considering our robot was fully constructed and functional. One major setback our team constantly ran into was disagreement on how to hold the brain. I just used a very temporary system of two plastic "holders" in an attempt to make it have friction and stay in place, however that barely worked. I think that I am the reason why the robot was completed, however my teammates did assist with designing the track and gathering the necessary materials. I don't think I would change my team that much, though perhaps I should let them build next time...
